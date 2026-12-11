@@ -1,0 +1,6 @@
+{
+  "name": "മാവിൻചോട്ടിലെ തട്ടുകട",
+  "description": "ചായയും കടിയും നിറഞ്ഞ മാവിൻചോട്ടിലെ തട്ടുകട — Traditional Malappuram/Kerala village roadside tea shop experience with cinematic 3D tea-serving intro, menu, story, gallery, map, and ambient village soundscape.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

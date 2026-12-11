@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">മാവിൻചോട്ടിലെ തട്ടുകട</string>
+    <string name="shop_full_title">ചായയും കടിയും നിറഞ്ഞ മാവിൻചോട്ടിലെ തട്ടുകട</string>
+    <string name="shop_place">വള്ളുവമ്പ്രം, മലപ്പുറം, കേരളം</string>
+    <string name="intro_greeting">ഒരു ചായ കുടിച്ചിട്ട് പോവാം... ☕</string>
+    <string name="intro_sub">മലപ്പുറം ഗ്രാമവഴിയോരത്തെ മധുരമുള്ള സായാഹ്നം</string>
+    <string name="intro_enter_cta">ചായക്കടയിലേക്ക് കയറാം →</string>
+    <string name="intro_skip">ഒഴിവാക്കുക</string>
+    <string name="hero_title">മാവിൻചോട്ടിൽ ഒരു ചായ ആയാലോ?</string>
+    <string name="hero_subtitle">ചായയുടെ രുചിയും നാട്ടിൻപുറത്തിന്റെ സ്നേഹവും ഒരിടത്ത്.</string>
+    <string name="hero_cta">മെനു കാണാം</string>
+    <string name="sound_on_desc">ശബ്ദം ഓൺ</string>
+    <string name="sound_off_desc">ശബ്ദം ഓഫ്</string>
+    <string name="cd_tea_master">ചായ നൽകുന്ന ചായക്കാരൻ</string>
+    <string name="cd_thattukada_hero">മാവിൻചോട്ടിലെ തട്ടുകട</string>
+    <string name="cd_replay_intro">ചായക്കടയിലേക്ക് വീണ്ടും പ്രവേശിക്കുക</string>
+</resources>
